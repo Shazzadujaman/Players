@@ -1,0 +1,42 @@
+.search-bar{
+    
+    text-align: center;
+}
+.main-container{
+    display: flex;
+    justify-content: space-around;
+}
+.player-container{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    border: 10px;
+    text-align: center;
+    box-shadow: 4px 4px 8px gray;
+    margin: 20px;
+}
+.player-card{
+    border: 2px solid #ddd;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    text-align: center;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.cart{
+    width: 40%;
+    text-align: center;
+    box-shadow: 4px 4px 8px gray;
+    margin: auto;
+    margin-right: 0px;
+
+}
+.cart-info{
+    border: 2px saddlebrown;
+     border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+     padding: 15px;
+     background-color: #f9f9f9;
+    margin: 10px;
+}
